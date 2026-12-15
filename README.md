@@ -7,7 +7,7 @@ An 18-servo, six-legged walking robot that I designed in Fusion 360, 3D-printed,
   <img src="media/1797315897631_image.png" width="49%" alt="Hexapod, top view">
 </p>
 
-![Hexapod walking](
+
 
 https://github.com/user-attachments/assets/3294d073-993f-4cf9-bdd8-72fc920465a1
 
