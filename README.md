@@ -2,7 +2,13 @@
 
 An 18-servo, six-legged walking robot that I designed in Fusion 360, 3D-printed, wired and programmed from scratch. It walks in three gaits, strafes in any direction, spins in place, and leans, tilts and twists its body. I drive it with a two-stick wireless remote that I also built.
 
-![Hexapod walking](media/hexapod_walking.gif)
+![Hexapod walking](
+
+https://github.com/user-attachments/assets/3294d073-993f-4cf9-bdd8-72fc920465a1
+
+
+
+)
 
 <p>
   <img src="media/1797315885724_image.png" width="49%" alt="Hexapod, angled view">
